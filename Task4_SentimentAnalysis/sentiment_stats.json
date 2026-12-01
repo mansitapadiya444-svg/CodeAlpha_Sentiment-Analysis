@@ -1,0 +1,20 @@
+{
+  "n": 3150,
+  "positive": 2493,
+  "neutral": 464,
+  "negative": 193,
+  "mean_score": 3.679365079365079,
+  "agree_with_stars": 0.7752380952380953,
+  "emotions": {
+    "joy": 1244,
+    "anger": 54,
+    "sadness": 73,
+    "fear": 12,
+    "disgust": 9
+  },
+  "highest_negative_product": "Black",
+  "highest_negative_rate": 0.10727969348659004,
+  "lowest_negative_product": "Heather Gray Fabric",
+  "lowest_negative_rate": 0.03821656050955414,
+  "lexicon_entries": 2477
+}

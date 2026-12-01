@@ -1,0 +1,47 @@
+CODEALPHA DATA ANALYTICS
+TASK 4 — SENTIMENT ANALYSIS
+Source: Amazon Alexa review text (amazon_alexa.tsv)
+Method: AFINN-111 lexicon (2,477 entries, including phrases such as 'not good').
+A following 'not' / 'never' / 'no' flips the next lexicon word.
+Score above 0 = positive, below 0 = negative, 0 = neutral.
+Emotions use a fixed word list for joy, anger, sadness, fear, and disgust.
+
+1. Positive, negative, neutral
+   Reviews: 3,150. Blank texts: 80 (they score 0 and land in neutral).
+   Positive: 2,493 (79.1%)
+   Neutral:  464 (14.7%)
+   Negative: 193 (6.1%)
+   Mean AFINN score: 3.68
+   Check against stars: 77.5% of reviews get the same label as the star bucket (4–5 positive, 3 neutral, 1–2 negative).
+   Among 5-star reviews, 85.5% are scored positive.
+   Among 1-star reviews, 31.7% are scored negative. The rest of the 1-star texts use few lexicon words, or they mix a complaint with a polite word.
+   Example, clearly positive (5 stars): score 16, 5 stars — I love my Echo smart speaker. I love the volume and clarity. It was easy to set up. ITs a wonderful gift for any age.
+   Example, clearly negative (1 or 2 stars): score -5, 1 stars — Device was not working. Followed all instructions for Alexa echo dot and it did not come on. Very upsetting.
+
+2. Emotions
+   A review is counted once per emotion when it contains one of that emotion's words.
+   - joy: 1,244 reviews
+   - anger: 54 reviews
+   - sadness: 73 reviews
+   - fear: 12 reviews
+   - disgust: 9 reviews
+   Joy is the common emotion. Anger, sadness, and disgust are the complaint emotions and are much smaller, which matches the 5-star pile-up.
+
+3. Public opinion and the weekly trend
+   Words most often used from the positive side of the lexicon:
+   love (829), great (661), like (435), easy (319), good (249), better (161), smart (158), fun (145)
+   Words most often used from the negative side:
+   problems (40), disappointed (39), problem (36), drop (26), trouble (25), hard (24), bad (21), pay (20)
+   'Alarm' and 'fire' are negative in AFINN, but here they usually name the product, so they are not treated as complaint words.
+   Week by week the mix stays mostly positive. Early weeks have few reviews, so the small swings before July are thin samples, not a change of opinion. No week is majority negative.
+
+4. What to do with this for marketing and the product
+   Marketing can honestly lead with praise. The repeated positive words are love, great, like, easy, good.
+   Do not spend that message on every product equally. Black has the highest share of negative-scored reviews among products with at least 50 reviews (10.7%). Heather Gray Fabric is the calmest on the same measure (3.8%).
+   Product work should open the negative reviews of Black first, especially lines that also hit anger or sadness words, and should ignore blank texts.
+
+Charts saved in this folder:
+   01_sentiment_labels.png
+   02_emotions.png
+   03_sentiment_by_week.png
+   04_negative_by_product.png
